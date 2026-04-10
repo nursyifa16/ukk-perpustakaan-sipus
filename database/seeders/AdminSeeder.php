@@ -11,11 +11,14 @@ class AdminSeeder extends Seeder
    public function run(): void
 {
     \App\Models\Admin::updateOrCreate(
-        ['username' => 'admin-sipus'], 
+        ['username' => 'admin-sipus'],
         [
             'nama_admin' => 'Nursyifa',
-            'password'   => bcrypt('adalah pokonya'), 
+            'password'   => bcrypt('adalah pokonya'),
         ]
+
     );
+
+    
 }
 }

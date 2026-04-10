@@ -6,13 +6,15 @@ use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Auth;
 use Illuminate\Support\Facades\DB;
 
+
 class SiswaAuthController extends Controller
 {
+    //LOGIN SISWA
     public function showLoginSiswa()
     {
         return view('login-siswa');
     }
-    
+
     public function login(Request $request)
     {
         $request->validate([
@@ -31,6 +33,8 @@ class SiswaAuthController extends Controller
         return back()->with('error', 'NIS atau Password salah!');
     }
 
+
+
     public function logout()
     {
         Auth::guard('siswa')->logout();
@@ -39,11 +43,11 @@ class SiswaAuthController extends Controller
 
     // DASHBOARD SISWA
     public function index()
-{
-    if (!auth()->guard('siswa')->check()) {
-        return redirect('/login-siswa');
-    }
+    {
+        if (!auth()->guard('siswa')->check()) {
+            return redirect('/login-siswa');
+        }
 
-    return view('dashboard-siswa', compact('data_buku_perpustakaan'));
-}
+        return view('dashboard-siswa', compact('data_buku_perpustakaan'));
+    }
 }
