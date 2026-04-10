@@ -23,13 +23,13 @@ Route::get('/pinjam/{id}', [PeminjamanController::class, 'prosesPinjam'])->name(
 Route::post('/kembalikan/{id}', [SiswaAuthController::class, 'kembalikan']);
 
 //login admin
-Route::get('/login-admin', [AuthController::class, 'showLoginAdmin'])->name('login'); 
+Route::get('/login-admin', [AuthController::class, 'showLoginAdmin'])->name('login');
 Route::post('/login-admin', [AuthController::class, 'loginAdmin'])->name('login.post');
 
-//DASHBOARD ADMIN 
+//DASHBOARD ADMIN
 Route::middleware(['auth:admin'])->group(function () {
     Route::get('/admin/dashboard', [AdminController::class, 'index'])->name('admin.dashboard');
-    Route::get('/dashboard-admin', [AdminController::class, 'index']); 
+    Route::get('/dashboard-admin', [AdminController::class, 'index']);
 
     //kelola buku
     Route::get('/admin/buku', [AdminController::class, 'buku'])->name('admin.buku');
@@ -45,11 +45,10 @@ Route::middleware(['auth:admin'])->group(function () {
     Route::get('/admin/anggota/edit/{id}', [AdminController::class, 'editAnggota'])->name('admin.editAnggota');
     Route::post('/admin/anggota/update/{id}', [AdminController::class, 'updateAnggota'])->name('admin.updateAnggota');
 
-   // Transaksi
+    // Transaksi
     Route::get('/admin/transaksi', [AdminController::class, 'transaksi'])->name('admin.transaksi');
     Route::get('/admin/transaksi/detail/{id}', [AdminController::class, 'detailTransaksi'])->name('transaksi.detail');
     Route::delete('/admin/transaksi/hapus/{id}', [AdminController::class, 'destroy'])->name('transaksi.destroy');
-
 });
 
 //Logout admin

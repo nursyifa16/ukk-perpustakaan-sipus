@@ -1,4 +1,4 @@
-<!DOCTYPE html> 
+<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
@@ -49,8 +49,7 @@
 <div class="container">
     <div class="row justify-content-center align-items-center" style="min-height: 100vh;">
         <div class="col-12 col-md-6 col-lg-5">
-            
-            {{-- Form Login Masuk ke Sini --}}
+
             <div class="login-card w-100">
                 <h5 class="text-center mb-4">Login Sebagai Admin</h5>
 
@@ -59,7 +58,7 @@
 
                     <div class="mb-3 position-relative">
                         <i class="fa fa-user position-absolute mt-2 ms-2 text-muted"></i>
-                        <input type="text" 
+                        <input type="text"
                             name="username"
                             class="form-control ps-5"
                             placeholder="Username"
@@ -69,7 +68,7 @@
 
                     <div class="mb-3 position-relative">
                         <i class="fa fa-lock position-absolute mt-2 ms-2 text-muted"></i>
-                        <input type="password" 
+                        <input type="password"
                             name="password"
                             class="form-control ps-5"
                             placeholder="Password"

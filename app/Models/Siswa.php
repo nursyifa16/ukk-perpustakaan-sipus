@@ -11,9 +11,9 @@ class Siswa extends Authenticatable
 
     protected $table = 'siswa';
     protected $primaryKey = 'id_siswa';
-    public $timestamps = false; 
+    public $timestamps = false;
     protected $fillable = [
-        
+
         'nis',
         'nama_siswa',
         'kelas',

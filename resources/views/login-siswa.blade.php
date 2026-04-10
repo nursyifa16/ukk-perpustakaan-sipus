@@ -61,18 +61,18 @@
 
                     <div class="mb-3 position-relative">
                         <i class="fa fa-id-card position-absolute mt-2 ms-2 text-muted"></i>
-                        <input type="text" 
+                        <input type="text"
                             name="nis"
-                            class="form-control ps-5" 
+                            class="form-control ps-5"
                             placeholder="Masukkan NIS"
                             required>
                     </div>
 
                     <div class="mb-3 position-relative">
                         <i class="fa fa-lock position-absolute mt-2 ms-2 text-muted"></i>
-                        <input type="password" 
+                        <input type="password"
                             name="password"
-                            class="form-control ps-5" 
+                            class="form-control ps-5"
                             placeholder="Masukkan Password"
                             autocomplete="new-password"
                             required>
