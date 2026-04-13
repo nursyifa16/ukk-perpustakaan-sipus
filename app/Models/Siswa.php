@@ -9,7 +9,7 @@ class Siswa extends Authenticatable
 {
     use Notifiable;
 
-    protected $table = 'siswa';
+    protected $table = 'siswas';
     protected $primaryKey = 'id_siswa';
     public $timestamps = false;
     protected $fillable = [

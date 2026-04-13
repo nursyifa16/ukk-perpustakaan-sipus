@@ -4,13 +4,13 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Dashboard Siswa - SIPUS</title>
-    
+
     <style>
         * { margin: 0; padding: 0; box-sizing: border-box; font-family: Arial, Helvetica, sans-serif; }
         body { b
-        ackground-color: #f4f7fe; 
-        display: flex; 
-        min-height: 100vh; 
+        ackground-color: #f4f7fe;
+        display: flex;
+        min-height: 100vh;
         }
 
         .sidebar {
@@ -24,12 +24,12 @@
             height: 100vh;
         }
 
-        .sidebar h2 { 
-        font-size: 24px; 
-        margin-bottom: 40px; 
-        text-align: center; 
+        .sidebar h2 {
+        font-size: 24px;
+        margin-bottom: 40px;
+        text-align: center;
         }
-        
+
         .sidebar a {
             color: rgba(255,255,255,0.8);
             text-decoration: none;
@@ -39,19 +39,19 @@
             display: block;
         }
 
-        .sidebar a:hover, .sidebar a.active { 
-        background: rgba(255, 255, 255, 0.2); 
-        color: white; 
+        .sidebar a:hover, .sidebar a.active {
+        background: rgba(255, 255, 255, 0.2);
+        color: white;
         }
 
-        .main-content { 
-        flex: 1; 
-        margin-left: 260px; 
-        padding: 40px; 
+        .main-content {
+        flex: 1;
+        margin-left: 260px;
+        padding: 40px;
         }
 
         header {
-            display: flex; 
+            display: flex;
             justify-content: space-between;
             align-items: center;
             margin-bottom: 40px;
@@ -60,19 +60,19 @@
             box-shadow: 0 4px 10px rgba(0,0,0,0.03);
         }
 
-        .book-grid { 
-            display: grid; 
-            grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); 
-            gap: 25px; 
+        .book-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+            gap: 25px;
         }
 
         .book-card {
-            background: white; 
-            padding: 20px; 
+            background: white;
+            padding: 20px;
             border-radius: 15px;
-            box-shadow: 0 4px 15px rgba(0,0,0,0.05); 
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
             transition: 0.3s;
-            border: 1px solid #eef0f7; 
+            border: 1px solid #eef0f7;
             text-align: center;
         }
 
@@ -86,16 +86,16 @@
             margin-bottom: 15px;
         }
 
-        .book-card h4 { 
-        color: #333; 
-        margin: 5px 0; 
-        font-size: 16px; 
+        .book-card h4 {
+        color: #333;
+        margin: 5px 0;
+        font-size: 16px;
         }
 
-        .book-card p { 
-        color: #777; 
-        font-size: 13px; 
-        margin-bottom: 15px; 
+        .book-card p {
+        color: #777;
+        font-size: 13px;
+        margin-bottom: 15px;
         }
 
         .btn-pinjam {
@@ -111,16 +111,16 @@
             border: none;
         }
 
-        .btn-pinjam:hover { 
-        background-color: #3B4D72; 
+        .btn-pinjam:hover {
+        background-color: #3B4D72;
         }
-        
-        .stok-info { 
-        font-size: 12px; 
-        font-weight: 700; 
-        color: #6FA8DC; 
-        margin-bottom: 10px; 
-        display: block; 
+
+        .stok-info {
+        font-size: 12px;
+        font-weight: 700;
+        color: #6FA8DC;
+        margin-bottom: 10px;
+        display: block;
         }
 
         .loan-container {
@@ -130,15 +130,15 @@
             box-shadow: 0 4px 15px rgba(0,0,0,0.05);
         }
 
-        .loan-table { 
-        width: 100%; 
-        border-collapse: collapse; 
-        text-align: left; 
+        .loan-table {
+        width: 100%;
+        border-collapse: collapse;
+        text-align: left;
         }
 
-        .loan-table th, .loan-table td { 
-        padding: 12px; 
-        border-bottom: 1px solid #f4f7fe; 
+        .loan-table th, .loan-table td {
+        padding: 12px;
+        border-bottom: 1px solid #f4f7fe;
         }
 
         .status-badge {
@@ -150,12 +150,12 @@
         }
 
         .btn-kembali {
-            background-color: #ffc107; 
-            color: #000; 
+            background-color: #ffc107;
+            color: #000;
             border: none;
-            padding: 5px 10px; 
-            border-radius: 5px; 
-            font-size: 12px; 
+            padding: 5px 10px;
+            border-radius: 5px;
+            font-size: 12px;
             font-weight: bold;
             cursor: pointer;
         }
@@ -189,8 +189,8 @@
             <div class="book-grid">
                 @foreach($buku as $b)
                 <div class="book-card">
-                   <img src="https://ui-avatars.com/api/?name={{ urlencode($b->judul_buku) }}&background=random&color=fff&size=500&bold=true&font-size=0.33" 
-                        class="book-cover" 
+                    <img src="https://ui-avatars.com/api/?name={{ urlencode($b->judul_buku) }}&background=random&color=fff&size=500&bold=true&font-size=0.33"
+                        class="book-cover"
                         style="width: 100%; height: 180px; object-fit: cover; border-radius: 10px; margin-bottom: 15px;"
                         alt="{{ $b->judul_buku }}">
                     <h4>{{ $b->judul_buku }}</h4>
@@ -210,7 +210,7 @@
                             <th>Judul Buku</th>
                             <th>Tanggal Pinjam</th>
                             <th>Status</th>
-                            <th>Aksi</th> 
+                            <th>Aksi</th>
                         </tr>
                     </thead>
                     <tbody>
@@ -226,7 +226,7 @@
                                         <button type="submit" class="btn-kembali" onclick="return confirm('Kembalikan buku?')">Kembalikan</button>
                                     </form>
                                 @else
-                                    <span style="color: #28a745; font-size: 12px;">✔️ Dikembalikan</span>
+                                    <span style="color: #28a745; font-size: 12px;"> Dikembalikan</span>
                                 @endif
                             </td>
                         </tr>
@@ -235,8 +235,8 @@
                         @endforelse
                     </tbody>
                 </table>
-            </div> 
-        @endif 
-    </div> 
+            </div>
+        @endif
+    </div>
 </body>
 </html>

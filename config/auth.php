@@ -48,7 +48,7 @@ return [
 
     'siswa' => [
         'driver' => 'session',
-        'provider' => 'siswa',
+        'provider' => 'siswas',
     ],
 ],
 
@@ -75,13 +75,13 @@ return [
         'model' => App\Models\User::class,
     ],
 
-    'admins' => [ // Pastikan blok ini ada
+    'admins' => [
         'driver' => 'eloquent',
-        'model' => App\Models\Admin::class, // Ini 'kunci' yang hilang tadi
+        'model' => App\Models\Admin::class,
     ],
 
 
-    'siswa' => [
+    'siswas' => [
         'driver' => 'eloquent',
         'model' => App\Models\Siswa::class,
     ],

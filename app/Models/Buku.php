@@ -13,4 +13,12 @@ class Buku extends Model
     protected $primaryKey = 'id_buku';
     public $timestamps = false;
 
+    protected $fillable = [
+        'id_buku',
+        'judul_buku',
+        'pengarang',
+        'stok',
+        'penerbit',
+        'tahun_terbit'
+    ];
 }
